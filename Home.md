@@ -5,7 +5,7 @@ Tiger Millionaire (T-M) is a project whose goal is to use machine learning model
 
 ***
 This is a work in progress.  This wiki will be updated as work progresses.
-Note:  These results are old.  I plan on updating them in the near future.
+Note:  These results are old.  I plan on updating them in the near future.  The pages explaining the individual files are up-to-date.
 ***
 ### Initial Steps
 
