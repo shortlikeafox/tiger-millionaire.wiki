@@ -1,11 +1,11 @@
-# tiger-millionaire
+# tiger-millionaire overview
 ## UFC Fight Predictor
 
 Tiger Millionaire (T-M) is a project whose goal is to use machine learning models to predict the winner of Ultimate Fighting Championship (UFC) fights. Not only will it predict winners, it will use the odds to predict profitable bets. The project will be deemed to be a success if we can create a model that is able to return a profit.  
 
 ***
 This is a work in progress.  This wiki will be updated as work progresses.
-
+Note:  These results are old.  I plan on updating them in the near future.
 ***
 ### Initial Steps
 
