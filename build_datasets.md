@@ -12,7 +12,7 @@ The actual behind-the-scenes for the scraper is super ugly.  If it ever breaks i
 
 # Dependencies
 * `get_rankings.ipynb`
-* `combine_odds_and_completed_events.ipynb`
+* [combine_odds_and_completed_events.ipynb](https://github.com/shortlikeafox/tiger-millionaire/wiki/combine_odds_and_completed_events)
 
 # Output
 Depending on how the variables set these files may be changed:
