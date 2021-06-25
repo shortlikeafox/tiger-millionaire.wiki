@@ -11,7 +11,7 @@ This notebook builds our datasources.  It updates completed events and it adds n
 The actual behind-the-scenes for the scraper is super ugly.  If it ever breaks in any considerable way I'll probably just scrap it and rewrite it.
 
 # Dependencies
-* `get_rankings.ipynb`
+* [get_rankings.ipynb](https://github.com/shortlikeafox/tiger-millionaire/wiki/get_rankings)
 * [combine_odds_and_completed_events.ipynb](https://github.com/shortlikeafox/tiger-millionaire/wiki/combine_odds_and_completed_events)
 
 # Output
